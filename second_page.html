@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fef8e7">
+  <title>Aldrich Luinne Roque</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Satisfy&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/page-two.css">
+</head>
+<body>
+  <div class="welcome" id="welcome">
+    <img class="jungle jungle-fill" src="assets/safari-frame.png" alt="">
+    <div class="sunlight" aria-hidden="true"></div>
+    <audio id="bg-music" src="assets/audio/safari-theme.wav" loop preload="auto"></audio>
+
+   <div class="frame-stage">
+  <!-- Safari Border -->
+  <img class="jungle jungle-frame" src="assets/frame4.png" alt="">
+  <img
+    class="safari-invite-badge"
+    src="assets/LUIN_INV.png  "
+    alt="You're Invited - Safari Theme"
+  >
+
+  <main class="stage">
+        <div class="layout">
+          <header class="invite-heading">
+            <svg class="ornament ornament-left" viewBox="0 0 140 28" aria-hidden="true">
+              <path d="M6 14h36" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M46 14c8-8 16-8 22 0 6 8 14 8 22 0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              <circle cx="104" cy="14" r="2.3" fill="currentColor"/>
+              <path d="M112 14h20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+            <svg class="ornament ornament-right" viewBox="0 0 140 28" aria-hidden="true">
+              <path d="M6 14h36" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M46 14c8-8 16-8 22 0 6 8 14 8 22 0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              <circle cx="104" cy="14" r="2.3" fill="currentColor"/>
+              <path d="M112 14h20" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </header>
+        </div>
+        <p class="page-two-kicker">A WILD LITTLE ADVENTURE</p>
+        <h2 id="adventure-title">Celebrating a Special Birthday <br>& Christening</h2>
+        <p class="page-two-name">ALDRICH LUINNE L. Roque</p>
+      </section>
+
+        <p>DECEMBER 23, 2026</p>
+        <span class="event-divider" aria-hidden="true"></span>
+        <p>12:00 NOON</p>
+        <span class="event-divider" aria-hidden="true"></span>
+        <p>ROQUE RESIDENCE</p>
+      </main>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
+<audio id="bg-music" src="assets/audio/safari-theme.wav"
+       loop preload="auto"></audio>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const audio = document.getElementById("bg-music");
+
+    if (!audio) return;
+
+    audio.volume = 0.5;
+
+    audio.play().catch(function () {
+        console.log("Music playback requires user interaction.");
+    });
+});
+</script>

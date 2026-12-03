@@ -1,0 +1,760 @@
+
+@media screen and (max-width: 600px) {
+  .safari-invite-badge {
+    width: min(65vw, 250px);
+    top: 5px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .safari-invite-badge {
+    width: 205px;
+    top: 5px;
+  }
+}
+
+.page-two-body {
+  min-height: 100%;
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: var(--cream);
+}
+
+.page-two {
+  position: relative;
+  isolation: isolate;
+  min-height: 116svh;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 30%, rgba(255, 255, 248, 0.54), transparent 58%),
+    linear-gradient(180deg, #f8efd9 0%, #fff8e8 45%, #f8efd9 100%);
+}
+
+.page-two-foliage {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* =====================================
+   LARGE CENTERED SAFARI INVITATION LOGO
+===================================== */
+
+.frame-stage {
+  position: relative;
+  overflow: visible;
+}
+
+.safari-invite-badge {
+  position: absolute;
+
+  /* Center horizontally */
+  left: 50%;
+  top: 5px;
+  transform: translateX(-50%);
+
+  /* Larger logo */
+  width: clamp(190px, 48vw, 320px);
+  height: auto;
+
+  max-width: none;
+  object-fit: contain;
+
+  z-index: 50;
+  display: block;
+
+  pointer-events: none;
+  user-select: none;
+}
+
+.page-two-side {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: clamp(3.1rem, 14vw, 11rem);
+}
+
+.page-two-side-left {
+  left: 0;
+}
+
+.page-two-side-right {
+  right: 0;
+}
+
+.page-two-side img {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 8px rgba(49, 61, 31, 0.12));
+}
+
+.page-two-side .leaves-upper {
+  top: 0;
+}
+
+.page-two-side .leaves-middle {
+  top: 34%;
+}
+
+.page-two-side .leaves-lower {
+  bottom: 0;
+}
+
+.page-two-animal {
+  position: absolute;
+  z-index: 1;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 7px 9px rgba(62, 48, 25, 0.14));
+  animation: pageTwoAnimalEntrance 0.9s ease-out both, pageTwoFloat 6s ease-in-out 0.9s infinite;
+}
+
+.animal-giraffe {
+  top: 20%;
+  left: 0;
+  width: clamp(5.2rem, 17vw, 13rem);
+  animation-delay: 0.08s, 1s;
+}
+
+.animal-elephant {
+  bottom: 1%;
+  left: 0;
+  width: clamp(7rem, 22vw, 18rem);
+  animation-delay: 0.2s, 1.1s;
+}
+
+.animal-zebra {
+  right: 0;
+  bottom: 6%;
+  width: clamp(4.5rem, 14vw, 11rem);
+  animation-delay: 0.3s, 1.2s;
+}
+
+.animal-lion {
+  right: clamp(0.75rem, 6vw, 5rem);
+  bottom: 0;
+  width: clamp(6.6rem, 19vw, 15rem);
+  animation-delay: 0.38s, 1.3s;
+}
+
+.page-two-content {
+  position: relative;
+  z-index: 2;
+  width: min(100% - 2rem, 54rem);
+  min-height: 116svh;
+  margin: 0 auto;
+  padding: clamp(1.75rem, 5svh, 3.75rem) clamp(0.5rem, 3vw, 1.5rem) 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  gap: clamp(1.15rem, 3.6svh, 2.5rem);
+  text-align: center;
+}
+
+.page-two-crown {
+  width: clamp(3.6rem, 9vw, 6rem);
+  height: clamp(2.6rem, 7vw, 4.4rem);
+  flex: 0 0 auto;
+  animation: pageTwoAnimalEntrance 0.8s ease-out both;
+}
+
+.page-two-crown img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.page-two-sign {
+  position: relative;
+  width: min(88vw, 37rem);
+  aspect-ratio: 496 / 150;
+  display: grid;
+  place-items: center;
+  filter: drop-shadow(0 8px 8px rgba(84, 48, 17, 0.19));
+  animation: pageTwoAnimalEntrance 0.9s ease-out both;
+}
+
+.page-two-sign img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.page-two-sign h1 {
+  position: relative;
+  z-index: 1;
+  max-width: 80%;
+  margin: 0;
+  color: BLACK;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1rem, 4.6vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: 0.045em;
+  line-height: 1.05;
+  text-shadow: 0 1px 0 rgba(255, 231, 174, 0.45);
+}
+
+.page-two-message {
+  width: min(100%, 40rem);
+  padding: clamp(0.8rem, 2.5vw, 1.4rem);
+  border-radius: 1rem;
+  background: rgba(255, 249, 233, 0.84);
+  box-shadow: 0 10px 24px rgba(110, 75, 34, 0.08);
+  animation: pageTwoTextEntrance 0.9s 0.15s ease-out both;
+}
+
+.page-two-kicker {
+  width: 100%;
+  margin: 0 auto 0.65rem;
+  padding: 0 12px;
+
+  color: var(--gold-deep);
+  font-family: "Lato", Arial, sans-serif;
+
+  font-size: clamp(0.7rem, 2.2vw, 1rem);
+  font-weight: 700;
+  letter-spacing: clamp(0.08em, 0.4vw, 0.17em);
+
+  text-align: center;
+  line-height: 1.5;
+
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+}
+
+.page-two-message h2 {
+  margin: 0;
+  color: #6a4524;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.1rem, 3vw, 1.8rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+/* =====================================
+   ELEGANT AND READABLE CHILD'S NAME
+===================================== */
+
+.page-two-name {
+  font-family: "Satisfy", cursive;
+  font-size: clamp(2.6rem, 7vw, 4.5rem);
+  font-weight: 400;
+  font-style: normal;
+
+  color: #805027;
+  text-align: center;
+
+  line-height: 1.2;
+  letter-spacing: 0.015em;
+
+  max-width: 100%;
+  margin: 0.8rem auto;
+
+  text-wrap: balance;
+  overflow-wrap: normal;
+
+  text-shadow:
+    0 1px 0 #fff8e9,
+    0 2px 0 rgba(255, 244, 223, 0.8),
+    0 5px 12px rgba(101, 66, 30, 0.16);
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+  .page-two-name {
+    font-size: clamp(2.2rem, 8.5vw, 3.2rem);
+    line-height: 1.2;
+    letter-spacing: 0;
+    padding-inline: 5px;
+  }
+}
+
+/* Small mobile */
+@media screen and (max-width: 380px) {
+  .page-two-name {
+    font-size: clamp(1.9rem, 8vw, 2.5rem);
+  }
+}
+
+/* Second page specific override */
+.seconds-page .page-two-name {
+  font-family: "Satisfy", cursive;
+  font-weight: 400;
+}
+
+/* =====================================
+   ELEGANT DATE, TIME AND VENUE CARDS
+===================================== */
+
+.page-two-event {
+  width: min(94%, 38rem);
+  margin: 0 auto;
+
+  padding: clamp(0.8rem, 2.5vw, 1.3rem);
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+
+  gap: clamp(0.65rem, 2vw, 1rem);
+
+  background: rgba(255, 249, 233, 0.88);
+
+  border: 1px solid rgba(176, 130, 58, 0.48);
+  border-radius: 18px;
+
+  box-shadow:
+    0 5px 18px rgba(105, 73, 34, 0.09),
+    inset 0 0 12px rgba(255, 255, 255, 0.65);
+
+  animation: pageTwoTextEntrance 0.9s 0.28s ease-out both;
+}
+
+/* Individual event cards */
+
+.page-two-event p {
+  position: relative;
+
+  margin: 0;
+  padding: 0.8rem 1rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 105px;
+  box-sizing: border-box;
+
+  color: #704a27;
+
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+  font-weight: 600;
+
+  letter-spacing: 0.045em;
+  line-height: 1.5;
+  text-align: center;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 250, 0.9),
+    rgba(248, 235, 207, 0.65)
+  );
+
+  border: 1px solid rgba(185, 143, 75, 0.3);
+  border-radius: 12px;
+
+  box-shadow: 0 3px 9px rgba(92, 62, 29, 0.06);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.page-two-event p:hover {
+  transform: translateY(-3px);
+
+  border-color: #c69a4d;
+
+  box-shadow:
+    0 7px 15px rgba(92, 62, 29, 0.12);
+}
+
+/* Decorative labels */
+
+.page-two-event p:nth-of-type(1)::before {
+  content: "DATE";
+}
+
+.page-two-event p:nth-of-type(2)::before {
+  content: "TIME";
+}
+
+.page-two-event p:nth-of-type(3)::before {
+  content: "VENUE";
+}
+
+.page-two-event p::before {
+  display: block;
+  margin-bottom: 0.25rem;
+
+  color: #b1843c;
+
+  font-family: "Lato", Arial, sans-serif;
+  font-size: 0.62rem;
+  font-weight: 800;
+
+  letter-spacing: 0.2em;
+}
+
+/* =====================================
+   DECORATIVE GOLD DIAMOND SEPARATORS
+===================================== */
+
+.event-divider {
+  position: relative;
+
+  flex: 0 0 11px;
+
+  width: 11px;
+  height: 11px;
+
+  background: linear-gradient(
+    135deg,
+    #e8c77b,
+    #a8792f
+  );
+
+  transform: rotate(45deg);
+
+  border: 1px solid #a8792f;
+  border-radius: 2px;
+
+  box-shadow: 0 2px 5px rgba(110, 75, 34, 0.18);
+}
+
+.event-divider::after {
+  content: "";
+
+  position: absolute;
+  inset: 3px;
+
+  background: #fff4d8;
+  border-radius: 50%;
+}
+
+/* =====================================
+   SECOND PAGE TYPOGRAPHY
+===================================== */
+
+.seconds-page {
+  font-family: var(--text);
+  font-size: clamp(1rem, 1.15vw, 1.125rem);
+  line-height: 1.5;
+}
+
+.seconds-page .page-two-kicker {
+  font-size: clamp(0.82rem, 2.1vw, 1.05rem);
+}
+
+.seconds-page .page-two-message h2 {
+  font-size: clamp(1.2rem, 3.2vw, 2rem);
+}
+
+.seconds-page .page-two-name {
+  font-size: clamp(2.7rem, 6vw, 4rem);
+  overflow-wrap: normal;
+}
+
+.seconds-page .page-two-event p {
+  font-size: clamp(0.86rem, 2.4vw, 1.1rem);
+}
+
+/* =====================================
+   EXPLORE INVITATION
+===================================== */
+
+.explore-invitation {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.explore-invitation svg {
+  width: 1.2rem;
+  color: var(--gold-deep);
+  animation: pageTwoArrow 1.7s ease-in-out infinite;
+}
+
+.explore-invitation:focus-visible {
+  outline: 2px solid var(--gold-deep);
+  outline-offset: 4px;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes pageTwoAnimalEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pageTwoTextEntrance {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pageTwoFloat {
+  0%, 100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -5px;
+  }
+}
+
+@keyframes pageTwoArrow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 430px) {
+  .page-two-side {
+    width: clamp(2.8rem, 13vw, 4rem);
+  }
+
+  .page-two-side .leaves-middle {
+    top: 38%;
+  }
+
+  .page-two-content {
+    width: min(100% - 1rem, 54rem);
+
+    padding-top: max(1.5rem, env(safe-area-inset-top));
+    padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+  }
+
+  .page-two-sign {
+    width: min(92vw, 29rem);
+  }
+
+  .page-two-message {
+    padding-inline: 0.55rem;
+    background: rgba(255, 249, 233, 0.91);
+  }
+
+  .seconds-page .page-two-name {
+    font-size: clamp(1.9rem, 10vw, 2.7rem);
+    overflow-wrap: normal;
+  }
+
+  /* Event cards on small screens */
+
+  .page-two-event {
+    width: min(92%, 22rem);
+
+    flex-direction: column;
+    gap: 0.55rem;
+
+    padding: 0.8rem;
+  }
+
+  .page-two-event p {
+    width: 100%;
+    min-width: 0;
+
+    box-sizing: border-box;
+
+    padding: 0.55rem 0.7rem;
+
+    font-size: 1rem;
+  }
+
+  .page-two-event p::before {
+    font-size: 0.58rem;
+  }
+
+  /* Smaller decorative diamond */
+
+  .event-divider {
+    width: 8px;
+    height: 8px;
+    flex-basis: 8px;
+  }
+
+  .event-divider::after {
+    inset: 2px;
+  }
+
+  .animal-giraffe {
+    top: 19%;
+    width: clamp(4.6rem, 20vw, 5.4rem);
+  }
+
+  .animal-elephant {
+    width: clamp(5.8rem, 25vw, 7rem);
+  }
+
+  .animal-lion {
+    right: 0.1rem;
+    width: clamp(5.2rem, 22vw, 6.4rem);
+  }
+
+  .animal-zebra {
+    bottom: 4%;
+    width: clamp(3.8rem, 16vw, 4.8rem);
+  }
+}
+
+/* =====================================
+   LANDSCAPE RESPONSIVENESS
+===================================== */
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .page-two,
+  .page-two-content {
+    min-height: 150svh;
+  }
+
+  .page-two-content {
+    gap: 1rem;
+    padding-block: 1rem;
+  }
+
+  .page-two-crown {
+    width: 3rem;
+    height: 2.2rem;
+  }
+
+  .page-two-side {
+    width: clamp(3rem, 10vw, 6rem);
+  }
+}
+
+/* =====================================
+   REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .page-two-animal,
+  .page-two-crown,
+  .page-two-sign,
+  .page-two-message,
+  .page-two-event,
+  .explore-invitation svg {
+    animation: none;
+  }
+}
+
+/* =====================================
+   PAGE TWO - EVENT DETAILS
+===================================== */
+
+.event-details {
+  width: min(90%, 420px);
+  margin: 18px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  position: relative;
+  z-index: 2;
+}
+
+.event-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  color: #76552c;
+}
+
+.event-item p {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(13px, 2.5vw, 17px);
+  font-weight: 600;
+  letter-spacing: 1.1px;
+  line-height: 1.4;
+  color: #604522;
+}
+
+.event-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  color: #98713a;
+}
+
+.event-divider {
+  width: min(190px, 55%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 3px 0;
+  color: #a78349;
+}
+
+.event-divider span {
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(
+    to right,
+    transparent,
+    #b99a65,
+    transparent
+  );
+}
+
+.divider-diamond {
+  font-size: 11px;
+  line-height: 1;
+  color: #a78349;
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 600px) {
+  .event-details {
+    width: 88%;
+    margin-top: 13px;
+    gap: 4px;
+  }
+
+  .event-item {
+    gap: 7px;
+  }
+
+  .event-item p {
+    font-size: clamp(11px, 3vw, 15px);
+    letter-spacing: 0.7px;
+  }
+
+  .event-icon {
+    width: 15px;
+    height: 15px;
+  }
+}
