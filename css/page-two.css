@@ -1,15 +1,15 @@
 
 @media screen and (max-width: 600px) {
-  .safari-invite-badge {
-    width: min(65vw, 250px);
-    top: 5px;
+  .welcome .safari-invite-badge {
+    width: min(50  vw, 275px);
+    top: 25px;
   }
 }
 
 @media screen and (max-width: 380px) {
-  .safari-invite-badge {
-    width: 205px;
-    top: 5px;
+  .welcome .safari-invite-badge {
+    width: min(47vw, 230px);
+    top: 25px;
   }
 }
 
@@ -39,10 +39,6 @@
   pointer-events: none;
 }
 
-/* =====================================
-   LARGE CENTERED SAFARI INVITATION LOGO
-===================================== */
-
 .frame-stage {
   position: relative;
   overflow: visible;
@@ -51,9 +47,8 @@
 .safari-invite-badge {
   position: absolute;
 
-  /* Center horizontally */
   left: 50%;
-  top: 5px;
+  top: 10px;
   transform: translateX(-50%);
 
   /* Larger logo */
@@ -221,7 +216,7 @@
   color: var(--gold-deep);
   font-family: "Lato", Arial, sans-serif;
 
-  font-size: clamp(0.7rem, 2.2vw, 1rem);
+  font-size: clamp(0.8rem, 2.3vw, 1rem);
   font-weight: 700;
   letter-spacing: clamp(0.08em, 0.4vw, 0.17em);
 
@@ -394,7 +389,7 @@
   color: #b1843c;
 
   font-family: "Lato", Arial, sans-serif;
-  font-size: 0.62rem;
+  font-size: 0.68rem;
   font-weight: 800;
 
   letter-spacing: 0.2em;
@@ -592,7 +587,7 @@
   }
 
   .page-two-event p::before {
-    font-size: 0.58rem;
+    font-size: 0.64rem;
   }
 
   /* Smaller decorative diamond */
@@ -749,7 +744,7 @@
   }
 
   .event-item p {
-    font-size: clamp(11px, 3vw, 15px);
+    font-size: clamp(12px, 3.1vw, 16px);
     letter-spacing: 0.7px;
   }
 

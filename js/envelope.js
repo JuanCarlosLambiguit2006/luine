@@ -2,20 +2,22 @@
 (function () {
   var envelope = document.getElementById("envelope");
   var openButton = document.getElementById("open-invitation");
+  var openInstruction = document.getElementById("open-instruction");
+  var openInstructionText = document.getElementById("open-instruction-text");
   var welcome = document.getElementById("welcome");
   var card = document.getElementById("invite-card");
   var pageTwo = document.getElementById("page-two");
+  var pageThree = document.getElementById("page-three");
   var music = document.getElementById("bg-music");
 
-  if (!envelope || !openButton || !welcome || !card || !pageTwo) {
+  if (!envelope || !openButton || !openInstruction || !openInstructionText ||
+      !welcome || !card || !pageTwo || !pageThree) {
     return;
   }
 
   var reduced = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
   ).matches;
-
-  var locked = false;
 
   function startMusic() {
     if (!music || !music.paused) return;
@@ -49,38 +51,42 @@
     );
   }
 
-  function showPageTwo() {
-    document.documentElement.classList.add("is-page-leaving");
+  function continueToPageTwo() {
+    document.dispatchEvent(
+      new CustomEvent("luinne:navigate-next")
+    );
+  }
 
+  function showConfirmationInstruction() {
+    openInstruction.classList.add("is-fading-out");
     window.setTimeout(function () {
-      welcome.hidden = true;
-      pageTwo.hidden = false;
-
-      document.documentElement.classList.remove("is-page-leaving");
-      document.documentElement.classList.add("is-page-two-active");
-
-      window.scrollTo(0, 0);
-
-      // Do not call play() again.
-      // The existing audio player continues playing.
-    }, reduced ? 0 : 220);
+      window.setTimeout(function () {
+        openInstructionText.textContent = "Click again to continue.";
+        openInstruction.classList.remove("is-fading-out");
+        openButton.setAttribute(
+          "aria-label",
+          "Click again to continue to the birthday invitation"
+        );
+      }, reduced ? 0 : 125);
+    }, reduced ? 0 : 500);
   }
 
   function openInvitation() {
-    // Start music on the first user interaction.
     startMusic();
 
-    if (locked) {
-      if (envelope.dataset.state === "open") {
-        showPageTwo();
-      }
-
+    if (envelope.dataset.state === "open") {
+      continueToPageTwo();
       return;
     }
 
-    locked = true;
+    if (envelope.dataset.state === "opening") {
+      return;
+    }
+
+    showConfirmationInstruction();
     envelope.dataset.state = "opening";
     openButton.disabled = true;
+    openButton.setAttribute("aria-label", "Opening the invitation");
 
     if (reduced) {
       envelope.classList.add("is-opening");

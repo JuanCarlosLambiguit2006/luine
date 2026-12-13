@@ -1,0 +1,843 @@
+
+:root {
+  --cream: #fef8e7;
+  --paper: #fbf3e2;
+  --ink: #6b4a28;
+  --ink-soft: #7d6244;
+  --gold: #c4a265;
+  --gold-deep: #9a7434;
+  --button: rgba(58, 44, 26, 0.78);
+  --shadow: rgba(92, 58, 18, 0.22);
+  --heading: "Great Vibes", "Segoe Script", "Palatino Linotype", cursive;
+  --text: "Cormorant Garamond", "Palatino Linotype", Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  min-height: 100%;
+  height: 100%;
+  background: var(--cream);
+}
+
+body {
+  color: var(--ink);
+  font-family: var(--text);
+  overflow: hidden;
+}
+
+img {
+  max-width: 100%;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+button {
+  font: inherit;
+}
+
+/* =====================================
+   FIRST PAGE - FULL SCREEN BACKGROUND
+===================================== */
+
+.welcome {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  height: 100dvh;
+  min-height: 100%;
+  overflow: hidden;
+  background: var(--cream);
+}
+
+.jungle {
+  pointer-events: none;
+}
+
+.jungle-fill {
+  position: absolute;
+  inset: -6%;
+  width: 112%;
+  height: 112%;
+  object-fit: cover;
+  filter: blur(18px) saturate(1.05);
+  transform: scale(1.06);
+}
+
+/* =====================================
+   RESPONSIVE SAFARI FRAME
+===================================== */
+
+.frame-stage {
+  position: relative;
+  z-index: 2;
+
+  width: min(100vw, calc(100dvh * 0.937));
+  max-width: 100vw;
+
+  height: 100%;
+  min-height: 100svh;
+  min-height: 100dvh;
+
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.jungle-frame {
+  position: absolute;
+  z-index: 1;
+
+  left: 50%;
+  top: 50%;
+
+  width: 100%;
+  height: 100%;
+
+  transform: translate(-50%, -50%);
+  object-fit: fill;
+
+  pointer-events: none;
+}
+
+.sunlight {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 8%,
+      rgba(255, 246, 214, 0.72),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 50% 108%,
+      rgba(196, 154, 84, 0.16),
+      transparent 36%
+    );
+}
+
+/* =====================================
+   MUSIC BUTTON
+===================================== */
+
+.music-btn {
+  position: fixed;
+  z-index: 30;
+
+  top: max(0.85rem, env(safe-area-inset-top));
+  left: max(0.85rem, env(safe-area-inset-left));
+
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+
+  padding: 0.48rem 0.95rem 0.48rem 0.7rem;
+
+  border: 1px solid rgba(255, 232, 186, 0.38);
+  border-radius: 999px;
+
+  background: var(--button);
+  color: #fff8ea;
+
+  letter-spacing: 0.03em;
+  cursor: pointer;
+
+  box-shadow: 0 8px 18px rgba(48, 32, 12, 0.18);
+}
+
+.music-btn:focus-visible,
+.seal-hit:focus-visible {
+  outline: 2px solid #f0d48a;
+  outline-offset: 3px;
+}
+
+.music-ico {
+  display: grid;
+  place-items: center;
+
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.music-ico svg {
+  width: 100%;
+  height: 100%;
+}
+
+.music-btn[aria-pressed="false"] .ico-pause,
+.music-btn[aria-pressed="true"] .ico-play {
+  display: none;
+}
+
+.music-label {
+  font-size: 1.02rem;
+  line-height: 1;
+}
+
+/* =====================================
+   MAIN INVITATION POSITION
+===================================== */
+
+.stage {
+  position: absolute;
+  z-index: 5;
+
+  left: 19%;
+  right: 19%;
+  top: 13%;
+  bottom: 12%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.layout {
+  width: 100%;
+  min-height: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: clamp(0.35rem, 1.3svh, 0.85rem);
+}
+
+/* =====================================
+   INVITATION HEADING
+===================================== */
+
+.invite-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: clamp(0.25rem, 1.4vw, 0.75rem);
+
+  width: min(100%, 42rem);
+  margin: 0 0 0.15rem;
+
+  color: var(--gold);
+}
+
+.invite-heading h1 {
+  margin: 0;
+
+  color: var(--ink);
+  font-family: var(--heading);
+
+  font-size: clamp(2.55rem, 8.4vw, 5.5rem);
+  font-weight: 400;
+
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+
+  text-shadow:
+    0 1px 0 rgba(255, 250, 238, 0.95),
+    0 10px 24px rgba(255, 246, 220, 0.75);
+
+  white-space: nowrap;
+}
+
+.ornament {
+  width: clamp(32px, 9vw, 92px);
+  height: auto;
+  flex: 0 0 auto;
+}
+
+.ornament-left {
+  transform: scaleX(-1);
+}
+
+/* =====================================
+   ENVELOPE
+===================================== */
+
+.envelope-float {
+  width: min(100%, 390px);
+  margin: 0.15rem 0 0.2rem;
+}
+
+.envelope-tilt {
+  position: relative;
+
+  width: 100%;
+  aspect-ratio: 1206 / 1305;
+
+  perspective: 1400px;
+  transform-style: preserve-3d;
+}
+
+.sheet {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.envelope-body {
+  z-index: 3;
+  filter: drop-shadow(0 16px 18px var(--shadow));
+}
+
+/* =====================================
+   ENVELOPE FLAP ANIMATION
+===================================== */
+
+.flap {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+
+  pointer-events: none;
+  transform-style: preserve-3d;
+}
+
+.flap-inner {
+  position: absolute;
+  inset: 0;
+
+  transform-origin: 50% 0%;
+  transform-style: preserve-3d;
+}
+
+.flap-face {
+  backface-visibility: hidden;
+}
+
+.flap-back {
+  transform: rotateX(180deg);
+  transform-origin: 50% 0%;
+}
+
+/* =====================================
+   ENVELOPE CLICK AREA
+===================================== */
+
+.seal-hit {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+
+  border: 0;
+  padding: 0;
+
+  background: transparent;
+  cursor: pointer;
+}
+
+.seal-hit::after {
+  content: "";
+
+  position: absolute;
+  left: 50%;
+  top: 39.2%;
+
+  width: 17%;
+  aspect-ratio: 1;
+
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+
+/* =====================================
+   INVITATION CARD
+===================================== */
+
+.invite-card {
+  position: absolute;
+  z-index: 7;
+
+  left: 16%;
+  right: 16%;
+  top: 34%;
+  height: 42%;
+
+  opacity: 0;
+  pointer-events: none;
+}
+
+.card-inner {
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0.6cqh;
+
+  min-width: 0;
+  padding: 8% 8% 10%;
+
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 252, 245, 0.4),
+      transparent 28%
+    ),
+    var(--paper);
+
+  border: 1px solid rgba(184, 142, 68, 0.7);
+
+  box-shadow:
+    inset 0 0 0 4px rgba(251, 243, 226, 0.9),
+    inset 0 0 0 5px rgba(184, 142, 68, 0.45),
+    0 10px 18px rgba(90, 55, 16, 0.14);
+}
+
+.card-kicker,
+.card-name {
+  margin: 0;
+
+  color: var(--gold-deep);
+  font-size: clamp(0.78rem, 2.1vw, 0.98rem);
+
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.card-inner h2 {
+  margin: 0;
+
+  color: #6a4524;
+  font-family: var(--heading);
+
+  font-size: clamp(1.55rem, 4.4vw, 2.35rem);
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+/* =====================================
+   BOTTOM INVITATION TEXT
+===================================== */
+
+.tagline,
+.hint {
+  margin: 0;
+  max-width: 28rem;
+
+  text-shadow: 0 1px 0 rgba(255, 250, 240, 0.85);
+}
+
+.tagline {
+  margin-top: 0.35rem;
+
+  color: #7a5733;
+  font-family: var(--heading);
+
+  font-size: clamp(1.45rem, 4.6vw, 2.2rem);
+  line-height: 1.05;
+}
+
+.hint {
+  margin-top: 0.28rem;
+
+  color: var(--ink-soft);
+  font-size: clamp(1.02rem, 3vw, 1.28rem);
+
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.hint-arrow {
+  display: block;
+
+  width: 1.15rem;
+  height: auto;
+
+  margin: 0.28rem auto 0;
+
+  color: var(--gold-deep);
+}
+
+/* =====================================
+   BACK LINK
+===================================== */
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.5rem 1rem;
+  margin-top: 0.3rem;
+
+  border: 1px solid rgba(154, 116, 52, 0.55);
+  border-radius: 999px;
+
+  color: var(--ink);
+  background: rgba(255, 250, 238, 0.84);
+
+  font-size: clamp(0.95rem, 2.8vw, 1.15rem);
+  text-decoration: none;
+
+  box-shadow: 0 5px 14px rgba(90, 55, 16, 0.12);
+}
+
+.back-link:focus-visible {
+  outline: 2px solid var(--gold-deep);
+  outline-offset: 3px;
+}
+
+/* =====================================
+   DETAILS CARD
+===================================== */
+
+.details-card {
+  width: min(88%, 32rem);
+  min-height: clamp(15rem, 40dvh, 24rem);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: clamp(0.8rem, 2.5vh, 1.4rem);
+  padding: clamp(1.5rem, 6vw, 3rem);
+
+  border: 1px solid rgba(184, 142, 68, 0.7);
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 252, 245, 0.4),
+      transparent 28%
+    ),
+    var(--paper);
+
+  box-shadow:
+    inset 0 0 0 5px rgba(251, 243, 226, 0.9),
+    inset 0 0 0 6px rgba(184, 142, 68, 0.45),
+    0 14px 28px rgba(90, 55, 16, 0.2);
+}
+
+.details-card h1 {
+  margin: 0;
+
+  color: #6a4524;
+  font-family: var(--heading);
+
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 400;
+  line-height: 0.98;
+}
+
+.details-name {
+  margin: 0;
+
+  color: var(--gold-deep);
+  font-size: clamp(1rem, 3.2vw, 1.35rem);
+
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 720px) {
+
+  .frame-stage {
+    width: 100vw;
+    max-width: none;
+    height: 100%;
+  }
+
+  .stage {
+    left: 12%;
+    right: 12%;
+    top: 13%;
+    bottom: 12%;
+  }
+
+  .invite-heading {
+    gap: 0.15rem;
+  }
+
+  .invite-heading h1 {
+    font-size: clamp(2.1rem, 8vw, 3.8rem);
+  }
+
+  .ornament {
+    width: clamp(20px, 7vw, 58px);
+  }
+
+  .envelope-float {
+    width: min(82%, 350px);
+  }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 600px) {
+
+  .welcome {
+    height: 100vh;
+    height: 100svh;
+    height: 100dvh;
+  }
+
+  .frame-stage {
+    width: 100%;
+    height: 100%;
+  }
+
+  .stage {
+    left: 10%;
+    right: 10%;
+
+    top: 12%;
+    bottom: 11%;
+
+    justify-content: center;
+  }
+
+  .layout {
+    gap: clamp(0.3rem, 1.2svh, 0.8rem);
+  }
+
+  .invite-heading {
+    width: 100%;
+    gap: clamp(0.1rem, 1vw, 0.3rem);
+  }
+
+  .invite-heading h1 {
+    font-size: clamp(2rem, 8.5vw, 3.3rem);
+    line-height: 1;
+    letter-spacing: 0;
+  }
+
+  .ornament {
+    width: clamp(18px, 6vw, 35px);
+  }
+
+  .envelope-float {
+    width: min(88%, 330px);
+    margin: 0.15rem auto;
+  }
+
+  .tagline {
+    font-size: clamp(1.3rem, 5vw, 1.8rem);
+    line-height: 1.1;
+  }
+
+  .hint {
+    font-size: clamp(0.9rem, 3.5vw, 1.1rem);
+    line-height: 1.3;
+  }
+
+  .music-btn {
+    top: max(0.65rem, env(safe-area-inset-top));
+    left: max(0.65rem, env(safe-area-inset-left));
+
+    padding: 0.42rem 0.8rem 0.42rem 0.6rem;
+  }
+
+  .music-label {
+    font-size: 0.92rem;
+  }
+
+}
+
+/* =====================================
+   SMALL MOBILE PHONES
+===================================== */
+
+@media (max-width: 380px) {
+
+  .stage {
+    left: 8%;
+    right: 8%;
+
+    top: 11%;
+    bottom: 10%;
+  }
+
+  .layout {
+    gap: 0.35rem;
+  }
+
+  .invite-heading h1 {
+    font-size: clamp(1.85rem, 8.5vw, 2.5rem);
+    letter-spacing: 0;
+  }
+
+  .ornament {
+    width: 19px;
+  }
+
+  .envelope-float {
+    width: min(90%, 270px);
+  }
+
+  .tagline {
+    font-size: 1.25rem;
+  }
+
+  .hint {
+    font-size: 0.9rem;
+  }
+
+}
+
+/* =====================================
+   SHORT PHONE SCREENS
+===================================== */
+
+@media (max-height: 760px) {
+
+  .stage {
+    top: 10%;
+    bottom: 9%;
+  }
+
+  .layout {
+    gap: clamp(0.2rem, 0.8svh, 0.6rem);
+  }
+
+  .envelope-float {
+    width: min(78%, 42dvh, 300px);
+  }
+
+  .invite-heading h1 {
+    font-size: clamp(2rem, 7dvh, 3.6rem);
+  }
+
+  .tagline {
+    font-size: clamp(1.2rem, 4dvh, 1.8rem);
+  }
+
+  .hint {
+    font-size: clamp(0.85rem, 2.8dvh, 1.1rem);
+  }
+
+}
+
+/* =====================================
+   VERY SHORT MOBILE SCREENS
+===================================== */
+
+@media (max-height: 650px) and (max-width: 600px) {
+
+  .stage {
+    top: 9%;
+    bottom: 8%;
+  }
+
+  .layout {
+    gap: 0.2rem;
+  }
+
+  .envelope-float {
+    width: min(72%, 36dvh, 250px);
+  }
+
+  .invite-heading h1 {
+    font-size: clamp(1.8rem, 6.5dvh, 2.7rem);
+  }
+
+  .tagline {
+    font-size: clamp(1.05rem, 3.5dvh, 1.4rem);
+  }
+
+  .hint {
+    font-size: clamp(0.8rem, 2.5dvh, 0.95rem);
+  }
+
+}
+
+/* =====================================
+   LARGE DESKTOP SCREENS
+===================================== */
+
+@media (min-width: 1100px) {
+
+  .envelope-float {
+    width: min(78%, 420px);
+  }
+
+}
+
+/* =====================================
+   LANDSCAPE PHONES
+===================================== */
+
+@media (orientation: landscape) and (max-height: 600px) {
+
+  .frame-stage {
+    width: min(100vw, calc(100dvh * 0.937));
+  }
+
+  .stage {
+    left: 20%;
+    right: 20%;
+
+    top: 7%;
+    bottom: 7%;
+  }
+
+  .layout {
+    gap: 0.25rem;
+  }
+
+  .invite-heading h1 {
+    font-size: clamp(1.7rem, 8dvh, 3.4rem);
+  }
+
+  .ornament {
+    width: clamp(20px, 6vw, 45px);
+  }
+
+  .envelope-float {
+    width: min(36dvh, 230px);
+  }
+
+  .tagline {
+    font-size: clamp(1rem, 4.5dvh, 1.7rem);
+  }
+
+  .hint {
+    font-size: clamp(0.8rem, 2.8dvh, 1rem);
+  }
+
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+
+}

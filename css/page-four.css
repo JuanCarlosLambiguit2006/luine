@@ -1,0 +1,272 @@
+.gift-page {
+  color: #6b4a28;
+}
+
+.gift-page .page-two-kicker,
+.gift-page #adventure-title,
+.gift-page .page-two-name,
+.gift-page .ornament,
+.gift-page .event-description,
+.gift-page .gift-label {
+  color: #6b4a28;
+}
+
+.gift-page .page-two-kicker {
+  margin: 0;
+}
+
+.gift-page #adventure-title {
+  margin: 0;
+}
+
+.gift-page .gift-stage {
+  left: 18%;
+  right: 18%;
+  top: 8%;
+  bottom: 3%;
+  justify-content: flex-start;
+  gap: 0.1rem;
+  padding: clamp(2rem, 7vh, 3.25rem) 0 0.75rem;
+  overflow: hidden;
+}
+
+.gift-page .page-two-kicker {
+  font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+  font-size: clamp(1.25rem, 4.8vw, 1.55rem);
+  font-weight: 700;
+}
+
+.gift-page #fourth-page-title {
+  margin: 0;
+  font-family: var(--heading);
+  font-size: clamp(1.7rem, 8vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.gift-page .page-two-name {
+  font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+  font-size: clamp(1.35rem, 5.2vw, 1.7rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin: 0.2rem 0 0;
+}
+
+.gift-page .gift-intro p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.08rem, 4.1vw, 1.28rem);
+  font-weight: 600;
+  line-height: 1.28;
+  max-width: 31ch;
+  margin: 6px auto 10px;
+  text-align: center;
+}
+
+.gift-list {
+  list-style: none;
+  margin: 6px auto 0;
+  padding: 0;
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.gift-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+}
+
+.gift-icon {
+  width: clamp(28px, 7.5vw, 34px);
+  height: clamp(28px, 7.5vw, 34px);
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.gift-label {
+  font-family: 'Cormorant Garamond', 'Lato', serif;
+  font-size: clamp(1.1rem, 4.2vw, 1.3rem);
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+.gift-item-highlight {
+  justify-content: center;
+  margin-top: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 600px) {
+  .gift-page .gift-stage {
+    left: 18%;
+    right: 18%;
+    top: 8%;
+    bottom: 3%;
+    padding: clamp(2rem, 7vh, 3.25rem) 0 0.6rem;
+  }
+
+  .gift-page .gift-stage > * {
+    min-height: 0;
+  }
+
+  .gift-page .layout {
+    flex: 0 1 auto;
+    gap: 0.1rem;
+  }
+
+  .gift-page .page-two-kicker {
+    font-size: clamp(1.05rem, 4.2vw, 1.3rem);
+  }
+
+  .gift-page .invite-heading {
+    margin: 0;
+  }
+
+  .gift-page #fourth-page-title {
+    font-size: clamp(1.7rem, 8vw, 2.4rem);
+    line-height: 1;
+  }
+
+  .gift-page .page-two-name {
+    font-size: clamp(1.1rem, 4.5vw, 1.35rem);
+    line-height: 1.15;
+    margin: 0.2rem 0 0;
+  }
+
+  .gift-page .gift-intro p {
+    max-width: 31ch;
+    font-size: clamp(0.95rem, 3.8vw, 1.05rem);
+    line-height: 1.2;
+    margin: 0.35rem auto 0.5rem;
+  }
+
+  .gift-list {
+    flex: 0 1 auto;
+    gap: 3px;
+    margin: 0 auto;
+  }
+
+  .gift-item {
+    gap: 8px;
+  }
+
+  .gift-icon {
+    width: clamp(24px, 6.5vw, 30px);
+    height: clamp(24px, 6.5vw, 30px);
+  }
+
+  .gift-label {
+    font-size: clamp(0.95rem, 3.9vw, 1.1rem);
+    line-height: 1.15;
+  }
+
+  .gift-item-highlight {
+    margin-top: 0;
+  }
+}
+
+@media (max-height: 650px) and (max-width: 600px) {
+  .gift-page .gift-stage {
+    top: 5%;
+    bottom: 2%;
+    padding: 1.4rem 0 0.35rem;
+  }
+
+  .gift-page .page-two-kicker {
+    font-size: clamp(0.9rem, 3.4vw, 1rem);
+  }
+
+  .gift-page #fourth-page-title {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+  }
+
+  .gift-page .page-two-name {
+    font-size: clamp(0.9rem, 3.4vw, 1rem);
+  }
+
+  .gift-page .gift-intro p {
+    font-size: clamp(0.86rem, 3vw, 0.94rem);
+    line-height: 1.06;
+  }
+
+  .gift-list {
+    gap: 1px;
+  }
+
+  .gift-icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .gift-label {
+    font-size: clamp(0.86rem, 3vw, 0.94rem);
+    line-height: 1.05;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 600px) {
+  .gift-page .gift-stage {
+    left: 8%;
+    right: 8%;
+    top: 5%;
+    bottom: 2%;
+    padding: 0.4rem 0;
+    gap: 0.1rem;
+  }
+
+  .gift-page .gift-stage > * {
+    min-height: 0;
+  }
+
+  .gift-page .layout {
+    flex: 0 1 auto;
+    gap: 0.1rem;
+  }
+
+  .gift-page .page-two-kicker {
+    font-size: clamp(0.9rem, 3vw, 1.1rem);
+  }
+
+  .gift-page .invite-heading {
+    margin: 0;
+  }
+
+  .gift-page .ornament {
+    width: clamp(16px, 3vw, 24px);
+  }
+
+  .gift-page #fourth-page-title {
+    font-size: clamp(1.35rem, 4vw, 1.8rem);
+    line-height: 1;
+  }
+
+  .gift-page .page-two-name {
+    font-size: 0.9rem;
+  }
+
+  .gift-page .gift-intro p {
+    font-size: clamp(0.82rem, 2.4vw, 0.94rem);
+    line-height: 1.02;
+  }
+
+  .gift-list {
+    flex: 0 1 auto;
+    gap: 1px;
+  }
+
+  .gift-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .gift-label {
+    font-size: clamp(0.82rem, 2.4vw, 0.94rem);
+    line-height: 1.02;
+  }
+}
