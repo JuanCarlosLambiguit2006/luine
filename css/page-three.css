@@ -796,3 +796,123 @@
     bottom: 20%;
   }
 }
+
+@media (orientation: landscape) and (max-height: 600px) {
+  #page-three .stage {
+    top: 5%;
+    bottom: 3%;
+  }
+
+  #page-three .page-two-kicker {
+    font-size: clamp(0.8rem, 3.2vh, 0.9rem);
+  }
+
+  #page-three #third-page-title {
+    font-size: clamp(1.7rem, 8vh, 2.4rem);
+    line-height: 1;
+  }
+
+  #page-three .page-two-name {
+    font-size: clamp(0.95rem, 4vh, 1.1rem);
+    line-height: 1.05;
+  }
+
+  #page-three .baptism-text {
+    font-size: clamp(0.8rem, 3.4vh, 0.9rem);
+    line-height: 1.05;
+  }
+
+  #page-three .safari-invite-badge {
+    width: clamp(80px, 30vh, 105px);
+  }
+
+  #page-three .event-description {
+    font-size: clamp(0.72rem, 3vh, 0.85rem);
+    line-height: 1.05;
+  }
+}
+
+@media (max-width: 600px) and (orientation: portrait) {
+  #page-three .safari-invite-badge {
+    width: min(58vw, 265px);
+  }
+}
+
+@media (max-width: 360px) and (orientation: portrait) {
+  #page-three .stage {
+    left: 12%;
+    right: 12%;
+  }
+
+  #page-three .safari-invite-badge {
+    top: 0;
+    margin-bottom: 0;
+  }
+
+  #page-three .baptism-text,
+  #page-three .event-description {
+    max-width: 100%;
+  }
+
+  #page-three .event-description {
+    font-size: clamp(0.8rem, 4vw, 0.9rem);
+    line-height: 1.05;
+  }
+}
+
+@media (max-width: 380px) and (orientation: portrait) {
+  #page-three .stage {
+    left: 20%;
+    right: 20%;
+    top: 5%;
+    bottom: 28%;
+    gap: 0.1rem;
+    justify-content: flex-start;
+    padding-top: 1.35rem;
+    container-type: inline-size;
+  }
+
+  #page-three .layout {
+    gap: 0;
+  }
+
+  #page-three .page-two-kicker {
+    font-size: clamp(0.72rem, 6.5cqi, 0.82rem);
+    line-height: 1;
+  }
+
+  #page-three .invite-heading {
+    margin: 0;
+  }
+
+  #page-three #third-page-title {
+    font-size: clamp(1.4rem, 13cqi, 1.7rem);
+    line-height: 1;
+  }
+
+  #page-three .ornament {
+    width: clamp(8px, 2.7cqi, 10px);
+  }
+
+  #page-three .page-two-name {
+    font-size: clamp(0.78rem, 6.5cqi, 0.9rem);
+    line-height: 1;
+  }
+
+  #page-three .baptism-text {
+    font-size: clamp(0.72rem, 6cqi, 0.82rem);
+    line-height: 1.05;
+  }
+
+  #page-three .safari-invite-badge {
+    width: clamp(140px, 78cqi, 150px);
+  }
+
+  #page-three .event-description {
+    max-width: 80%;
+    margin-top: auto;
+    padding-inline: 0;
+    font-size: clamp(0.65rem, 5.2cqi, 0.75rem);
+    line-height: 1.05;
+  }
+}

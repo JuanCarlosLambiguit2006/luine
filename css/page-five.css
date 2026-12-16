@@ -327,3 +327,14 @@
   }
 
 }
+
+@media (max-width: 360px) and (orientation: portrait) {
+  .dresscode-page .dresscode-stage {
+    --dresscode-bottom-inset: calc(30% + 10px);
+  }
+
+  .attire-sections {
+    width: min(90%, 32rem);
+    margin-top: 0;
+  }
+}

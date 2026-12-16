@@ -376,6 +376,7 @@ button {
   top: 34%;
   height: 42%;
 
+  container-type: inline-size;
   opacity: 0;
   pointer-events: none;
 }
@@ -419,6 +420,7 @@ button {
   font-size: clamp(0.85rem, 2.1vw, 0.98rem);
 
   letter-spacing: 0.14em;
+  letter-spacing: clamp(0.04em, 0.5cqi, 0.14em);
   text-transform: uppercase;
 }
 
@@ -653,6 +655,31 @@ button {
     margin: 0.15rem auto;
   }
 
+  .card-inner {
+    gap: clamp(0.1rem, 0.4vw, 0.35rem);
+    gap: clamp(0.1rem, 1.3cqi, 0.35rem);
+    padding: 4% 5%;
+    padding: 4cqi 5cqi;
+  }
+
+  .card-kicker,
+  .card-name {
+    font-size: clamp(0.58rem, 2.4vw, 0.9rem);
+    font-size: clamp(0.58rem, 7cqi, 0.9rem);
+    letter-spacing: clamp(0.02em, 0.08vw, 0.08em);
+    letter-spacing: clamp(0.02em, 0.35cqi, 0.08em);
+    line-height: 1.05;
+  }
+
+  .card-inner h2 {
+    max-width: 100%;
+    font-size: clamp(0.9rem, 4.6vw, 1.55rem);
+    font-size: clamp(0.9rem, 14cqi, 1.55rem);
+    line-height: 0.9;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
   .tagline {
     font-size: clamp(1.18rem, 4.5vw, 1.62rem);
     line-height: 1.1;
@@ -835,6 +862,23 @@ button {
 
   .hint {
     font-size: clamp(0.76rem, 2.5dvh, 0.9rem);
+  }
+
+  .card-inner {
+    gap: 0.1rem;
+    gap: clamp(0.08rem, 1cqi, 0.18rem);
+    padding: 2cqi 4cqi;
+  }
+
+  .card-kicker,
+  .card-name {
+    font-size: clamp(0.5rem, 5.5cqi, 0.7rem);
+    line-height: 1;
+  }
+
+  .card-inner h2 {
+    font-size: clamp(0.7rem, 11cqi, 0.95rem);
+    line-height: 0.88;
   }
 
 }

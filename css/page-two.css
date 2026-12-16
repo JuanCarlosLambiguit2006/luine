@@ -1,7 +1,7 @@
 
 @media screen and (max-width: 600px) {
   .welcome .safari-invite-badge {
-    width: min(50  vw, 275px);
+    width: min(50vw, 275px);
     top: 25px;
   }
 }
@@ -707,6 +707,13 @@
 .event-icon.church-icon {
   align-self: flex-start;
   margin-top: 0.25rem;
+  transform: translateX(1.5px);
+}
+
+.event-icon.church-icon + p {
+  width: max-content;
+  max-width: min(20rem, calc(100% - 8px));
+  text-align: center;
 }
 
 .event-divider {
@@ -760,5 +767,137 @@
 
   .event-icon.church-icon {
     margin-top: 0.1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .event-icon.church-icon + p {
+    max-width: clamp(11.25rem, calc(45vw + 10px), 12.5rem);
+  }
+
+  .event-icon.church-icon {
+    transform: translateX(clamp(0px, calc(28.5px - 6vw), 8px));
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 600px) {
+  .event-icon.church-icon + p {
+    max-width: 18.1875em;
+  }
+}
+
+@media screen and (min-width: 601px) and (max-width: 679px) {
+  .event-icon.church-icon + p {
+    max-width: min(20rem, calc(16.45em + 40px));
+  }
+}
+
+@media screen and (min-width: 665px) and (max-width: 679px) {
+  .event-icon.church-icon + p {
+    max-width: 20rem;
+  }
+
+  .event-icon.church-icon {
+    transform: translateX(calc(147.5px - 21.5vw));
+  }
+}
+
+@media screen and (min-width: 415px) and (max-width: 425px) {
+  .event-icon.church-icon {
+    transform: translateX(4px);
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  #page-two .safari-invite-badge {
+    top: max(0px, env(safe-area-inset-top));
+    width: clamp(80px, 28vh, 100px);
+  }
+
+  #page-two .stage {
+    left: 8%;
+    right: 8%;
+    top: 32%;
+    bottom: 3%;
+    justify-content: flex-start;
+    gap: 0.1rem;
+  }
+
+  #page-two .layout {
+    flex: 0 0 auto;
+    gap: 0;
+  }
+
+  #page-two .page-two-kicker {
+    margin: 0;
+    font-size: clamp(0.65rem, 3vh, 0.8rem);
+    line-height: 1.1;
+  }
+
+  #page-two #adventure-title {
+    margin: 0;
+    font-size: clamp(0.85rem, 4vh, 1.05rem);
+    line-height: 1.05;
+  }
+
+  #page-two .page-two-name {
+    margin: 0.1rem auto;
+    font-size: clamp(0.95rem, 4.2vh, 1.1rem);
+    line-height: 1.05;
+  }
+
+  #page-two .event-details {
+    width: 100%;
+    margin-top: 0.1rem;
+    gap: 0.1rem;
+  }
+
+  #page-two .event-item {
+    gap: 0.35rem;
+  }
+
+  #page-two .event-item p {
+    font-size: clamp(0.7rem, 3vh, 0.78rem);
+    letter-spacing: 0.03em;
+    line-height: 1.05;
+  }
+
+  #page-two .event-icon {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+@media (max-width: 600px) and (orientation: portrait) {
+  #page-two .stage {
+    top: 29%;
+    bottom: 12%;
+    justify-content: flex-start;
+    gap: 0;
+  }
+
+  #page-two .page-two-kicker {
+    margin: 0;
+  }
+
+  #page-two #adventure-title {
+    margin: 0;
+    font-size: clamp(1.3rem, 7vw, 1.8rem);
+    line-height: 1.05;
+  }
+
+  #page-two .page-two-name {
+    margin: 0.1rem auto;
+    font-size: clamp(1.65rem, 9vw, 2.15rem);
+    line-height: 1.08;
+  }
+
+  #page-two .event-details {
+    margin-top: 0.1rem;
+  }
+
+  #page-two .event-item p {
+    font-size: clamp(0.8rem, 3.6vw, 1rem);
+    line-height: 1.15;
   }
 }
