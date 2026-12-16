@@ -1,14 +1,14 @@
 
 @media screen and (max-width: 600px) {
   .welcome .safari-invite-badge {
-    width: min(50vw, 275px);
+    width: min(50vw, 26svh, 275px);
     top: 25px;
   }
 }
 
 @media screen and (max-width: 380px) {
   .welcome .safari-invite-badge {
-    width: min(47vw, 230px);
+    width: min(47vw, 24svh, 230px);
     top: 25px;
   }
 }

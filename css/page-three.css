@@ -767,8 +767,24 @@
 }
 
 #page-three .safari-invite-badge {
-  top: clamp(-9px, -0.8vh, -5px);
-  margin-bottom: clamp(-9px, -0.8vh, -5px);
+  width: min(58vw, 28svh, 265px);
+  max-width: 100%;
+  max-height: 28svh;
+  flex: 0 1 auto;
+  top: 0;
+  margin-top: 0.6rem;
+  margin-bottom: 0;
+}
+
+#page-three .jungle-frame {
+  object-fit: contain;
+}
+
+@media (min-width: 721px) {
+  #page-three .stage {
+    left: 25%;
+    right: 25%;
+  }
 }
 
 #page-three .event-description {
@@ -823,7 +839,8 @@
   }
 
   #page-three .safari-invite-badge {
-    width: clamp(80px, 30vh, 105px);
+    width: min(30vh, 105px);
+    max-height: 30vh;
   }
 
   #page-three .event-description {
@@ -834,7 +851,7 @@
 
 @media (max-width: 600px) and (orientation: portrait) {
   #page-three .safari-invite-badge {
-    width: min(58vw, 265px);
+    width: min(58vw, 28svh, 265px);
   }
 }
 
@@ -905,7 +922,8 @@
   }
 
   #page-three .safari-invite-badge {
-    width: clamp(140px, 78cqi, 150px);
+    width: min(78cqi, 25svh, 150px);
+    max-height: 25svh;
   }
 
   #page-three .event-description {
