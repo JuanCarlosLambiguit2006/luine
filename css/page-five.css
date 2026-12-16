@@ -1,0 +1,329 @@
+.dress-code-page {
+  display: grid;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: 100vh;
+  height: 100dvh;
+  place-items: center;
+  overflow: hidden;
+  background: #fef8e7;
+}
+
+.dress-code-page .frame-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 100dvh;
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+.dress-code-page .jungle-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: none;
+  object-fit: fill;
+  animation: none;
+}
+
+.dress-code-content {
+  position: absolute;
+  z-index: 2;
+  inset: 24% 10.5% 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: clamp(0.25rem, 0.9cqw, 0.45rem);
+  color: #4a3219;
+  text-align: center;
+}
+
+.dress-code-content h1 {
+  margin: 0;
+  color: #9a6b26;
+  font-family: "Great Vibes", "Segoe Script", cursive;
+  font-size: clamp(2rem, 7.2cqw, 2.5rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.dress-code-message {
+  margin: 0;
+  color: #4a3219;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1rem, 3.8cqw, 1.2rem);
+  font-weight: 600;
+  line-height: 1.22;
+}
+
+.paw-divider {
+  display: flex;
+  width: min(82%, 13rem);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.45rem, 2cqw, 0.85rem);
+  color: #6b4a28;
+}
+
+.paw-divider svg {
+  display: block;
+  width: clamp(1.7rem, 7cqw, 2.1rem);
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+
+.paw-divider-line {
+  height: 2px;
+  flex: 1 1 auto;
+  border-radius: 50%;
+  background: linear-gradient(90deg, transparent, #c59b5f 35%, #c59b5f 65%, transparent);
+}
+
+.reception-details {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  color: #7a5429;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(0.98rem, 3.7cqw, 1.15rem);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.closing-banner {
+  display: block;
+  width: min(68cqw, 70vw, 34rem);
+  height: auto;
+  margin: 23px 0 0;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 3px 4px rgba(75, 67, 28, 0.15));
+}
+
+@media (max-width: 360px) {
+  .dress-code-content {
+    inset-inline: 9.5%;
+    gap: 0.25rem;
+  }
+
+}
+
+@media (max-height: 600px) {
+  .dress-code-content {
+    inset-block: 20% 10%;
+    gap: 0.2rem;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 600px) {
+  .dress-code-content {
+    inset-block: 17% 22%;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+
+  .dress-code-content h1 {
+    font-size: clamp(1.35rem, 5vh, 1.9rem);
+  }
+
+  .dress-code-message {
+    font-size: clamp(0.82rem, 3.7vh, 1rem);
+    line-height: 1.15;
+  }
+
+  .paw-divider {
+    gap: 0.3rem;
+  }
+
+  .paw-divider svg {
+    width: clamp(1.1rem, 5vh, 1.5rem);
+  }
+
+  .reception-details {
+    font-size: clamp(0.82rem, 3.5vh, 1rem);
+    line-height: 1.15;
+  }
+
+  .closing-banner {
+    width: min(68cqw, 70vw, 30rem, 34.5vh);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dress-code-page .jungle-frame {
+    animation: none;
+  }
+}
+
+.dresscode-page .frame-stage {
+  container-type: inline-size;
+  overflow: hidden;
+}
+
+.dresscode-page .jungle-frame {
+  animation: none;
+}
+
+.dresscode-page .dresscode-stage {
+  --dresscode-bottom-inset: calc(36% + 10px);
+  inset: 20% 10.5% var(--dresscode-bottom-inset);
+  justify-content: flex-start;
+}
+
+.dresscode-content {
+  --dresscode-gap: clamp(0.25rem, 0.9cqw, 0.45rem);
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--dresscode-gap);
+  color: #4a3219;
+  text-align: center;
+}
+
+.dresscode-heading {
+  margin: 0;
+  color: #9a6b26;
+  font-family: "Great Vibes", "Segoe Script", cursive;
+  font-size: clamp(2rem, 7.2cqw, 2.5rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.dresscode-body {
+  margin: 0;
+  color: #4a3219;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1rem, 3.8cqw, 1.2rem);
+  font-weight: 600;
+  line-height: 1.22;
+}
+
+.dresscode-divider {
+  display: flex;
+  width: min(82%, 13rem);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.45rem, 2cqw, 0.85rem);
+  color: #6b4a28;
+}
+
+.dresscode-divider svg {
+  display: block;
+  width: clamp(1.7rem, 7cqw, 2.1rem);
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+
+.divider-line {
+  height: 2px;
+  flex: 1 1 auto;
+  border-radius: 50%;
+  background: linear-gradient(90deg, transparent, #c59b5f 35%, #c59b5f 65%, transparent);
+}
+
+.dresscode-reception {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  color: #7a5429;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(0.98rem, 3.7cqw, 1.15rem);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.dresscode-banner {
+  display: block;
+  width: min(68cqw, 70vw, 34rem);
+  height: auto;
+  margin: 23px 0 0;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 3px 4px rgba(75, 67, 28, 0.15));
+}
+
+.attire-sections {
+  display: grid;
+  width: min(95%, 38rem);
+  min-height: 0;
+  flex: 1 1 0;
+  margin-top: calc(15px - var(--dresscode-gap));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  justify-content: center;
+  gap: clamp(0.35rem, 1.3cqw, 0.8rem);
+}
+
+.attire-section {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.attire-composite {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 360px) {
+  .dresscode-page .dresscode-stage {
+    inset-inline: 9.5%;
+  }
+}
+
+@media (max-height: 600px) {
+  .dresscode-page .dresscode-stage {
+    inset-block: 20% var(--dresscode-bottom-inset);
+  }
+
+  .attire-sections {
+    width: min(70%, 28rem);
+  }
+
+  .dresscode-content {
+    --dresscode-gap: 0.2rem;
+  }
+
+}
+
+@media (orientation: landscape) and (max-height: 600px) {
+  .dresscode-page .dresscode-stage {
+    inset-block: 17% var(--dresscode-bottom-inset);
+    justify-content: center;
+  }
+
+  .dresscode-content {
+    --dresscode-gap: 0.25rem;
+  }
+
+  .dresscode-heading {
+    font-size: clamp(1.35rem, 5vh, 1.9rem);
+  }
+
+  .dresscode-divider {
+    gap: 0.3rem;
+  }
+
+  .dresscode-divider svg {
+    width: clamp(1.1rem, 5vh, 1.5rem);
+  }
+
+  .dresscode-reception {
+    font-size: clamp(0.82rem, 3.5vh, 1rem);
+    line-height: 1.15;
+  }
+
+}

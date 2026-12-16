@@ -704,6 +704,11 @@
   color: #98713a;
 }
 
+.event-icon.church-icon {
+  align-self: flex-start;
+  margin-top: 0.25rem;
+}
+
 .event-divider {
   width: min(190px, 55%);
   display: flex;
@@ -751,5 +756,9 @@
   .event-icon {
     width: 15px;
     height: 15px;
+  }
+
+  .event-icon.church-icon {
+    margin-top: 0.1rem;
   }
 }

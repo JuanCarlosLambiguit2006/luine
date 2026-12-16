@@ -3,7 +3,8 @@
     document.getElementById("welcome"),
     document.getElementById("page-two"),
     document.getElementById("page-three"),
-    document.getElementById("page-four")
+    document.getElementById("page-four"),
+    document.getElementById("page-five")
   ];
 
   if (pages.some(function (page) { return !page; })) {
