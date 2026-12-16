@@ -780,11 +780,16 @@
   object-fit: contain;
 }
 
-@media (min-width: 721px) {
-  #page-three .stage {
-    left: 25%;
-    right: 25%;
-  }
+#page-three .frame-stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(100vw, 56.25dvh);
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 9 / 16;
+  margin: 0;
+  transform: translate(-50%, -50%);
 }
 
 #page-three .event-description {
